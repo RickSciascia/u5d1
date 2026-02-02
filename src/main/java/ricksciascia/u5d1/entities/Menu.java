@@ -2,9 +2,11 @@ package ricksciascia.u5d1.entities;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
+import lombok.Setter;
 
 @AllArgsConstructor
 @Getter
+@Setter
 public abstract class Menu {
     private String nome;
     private int calorie;
@@ -13,7 +15,7 @@ public abstract class Menu {
 
     @Override
     public String toString() {
-        return "Menu{" +
+        return "{" +
                 "nome='" + nome + '\'' +
                 ", calorie=" + calorie +
                 ", prezzo=" + prezzo +

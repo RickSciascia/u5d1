@@ -6,7 +6,17 @@ import java.util.List;
 
 
 public class Pizza extends Menu{
-    public Pizza(String nome, int calorie, double prezzo) {
+    private List<Topping> listaIngredienti;
+    public Pizza(String nome, int calorie, double prezzo , List<Topping> listaIngredienti) {
         super(nome, calorie, prezzo);
+        this.listaIngredienti = listaIngredienti;
+    }
+
+    @Override
+    public String toString() {
+        return "Pizza{" +
+                " " + super.getNome() + " " + super.getCalorie() + " " + super.getPrezzo() + " " +
+                "listaIngredienti=" + listaIngredienti +
+                '}';
     }
 }
